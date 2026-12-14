@@ -3,7 +3,7 @@
   "version": "0.0.0-placeholder",
   "description": "Parse a torrent file (name, hash, files, pieces)",
   "keywords": [],
-  "homepage": "https://torrent-file.xmplaylist.com",
+  "homepage": "https://torrent-file.ep.workers.dev",
   "license": "MIT",
   "author": "Scott Cooper <scttcper@gmail.com>",
   "repository": {

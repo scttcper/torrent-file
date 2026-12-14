@@ -6,7 +6,7 @@ Supports BitTorrent v1 ([BEP 3](https://www.bittorrent.org/beps/bep_0003.html)),
 
 This project is based on [parse-torrent](https://www.npmjs.com/package/parse-torrent) and [node-bencode](https://github.com/themasch/node-bencode). It includes a strict [bencode](https://www.bittorrent.org/beps/bep_0003.html#bencoding) encoder and decoder built around `Uint8Array` rather than Node.js `Buffer`.
 
-Demo: https://torrent-file.xmplaylist.com
+Demo: https://torrent-file.ep.workers.dev
 
 ## Install
 
