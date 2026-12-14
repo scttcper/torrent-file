@@ -3,7 +3,7 @@
   "version": "0.0.0-placeholder",
   "description": "Parse a torrent file (name, hash, files, pieces)",
   "keywords": [],
-  "homepage": "https://torrent-file.pages.dev",
+  "homepage": "https://torrent-file.xmplaylist.com",
   "license": "MIT",
   "author": "Scott Cooper <scttcper@gmail.com>",
   "repository": {
@@ -24,19 +24,22 @@
   "scripts": {
     "lint": "oxfmt --check && oxlint .",
     "lint:fix": "oxfmt && oxlint . --fix",
-    "prepare": "pnpm run build",
+    "prepare": "node --run build",
     "build": "tsc",
     "test": "vitest run",
     "test:watch": "vitest",
     "bench": "vitest bench ./bench/index.bench.ts",
     "demo:watch": "pnpm -C demo dev",
-    "demo:build": "pnpm -C demo build"
+    "demo:build": "cd demo && node --run build",
+    "demo:deploy": "cf deploy demo/dist",
+    "demo:preview": "cf previews deploy demo/dist"
   },
   "dependencies": {},
   "devDependencies": {
     "@ctrl/oxlint-config": "1.5.0",
     "@sindresorhus/tsconfig": "8.1.0",
     "@types/node": "26.6.4",
+    "cf": "1.1.0",
     "oxfmt": "0.71.0",
     "oxlint": "1.86.0",
     "parse-torrent": "11.0.24",
@@ -52,5 +55,5 @@
   "engines": {
     "node": ">20"
   },
-  "packageManager": "pnpm@12.9.1"
+  "packageManager": "pnpm@12.28.0"
 }
